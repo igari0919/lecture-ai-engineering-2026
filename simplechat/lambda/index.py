@@ -21,7 +21,7 @@ bedrock_client = None
 bedrock_region = None
 
 # モデルID
-MODEL_ID = os.environ.get("MODEL_ID", "us.amazon.nova-lite-v1:0")
+MODEL_ID = os.environ.get("MODEL_ID", "us.amazon.nova-2-lite-v1:0")
 
 # ------------------------------------------------------------
 # 共有の Bedrock への切り替え
